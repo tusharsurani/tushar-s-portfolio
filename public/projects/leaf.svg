@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2A4A"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64FFDA"/>
+      <stop offset="100%" stop-color="#3DE5BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Pixel grid simulating CNN feature map -->
+  <g>
+    <g transform="translate(60,90)" opacity="0.85">
+      <rect width="280" height="280" rx="18" fill="#0F2545" stroke="#64FFDA" stroke-opacity="0.3"/>
+      <g>
+        <!-- Stylised leaf -->
+        <path d="M200 60 C140 80 90 130 80 200 C70 250 110 250 150 250 C200 250 240 220 250 170 C260 130 240 90 200 60 Z"
+              fill="url(#leaf)"/>
+        <path d="M200 60 C170 100 150 140 140 200 C135 230 145 240 150 250" stroke="#0A192F" stroke-width="3" fill="none"/>
+        <g stroke="#0A192F" stroke-width="2" fill="none">
+          <path d="M170 110 L195 130"/><path d="M155 145 L185 160"/><path d="M145 180 L180 190"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Confidence bars -->
+    <g transform="translate(400,120)" font-family="ui-monospace, monospace" font-size="13" fill="#CCD6F6">
+      <text x="0" y="-14" fill="#64FFDA" letter-spacing="0.18em">PREDICTIONS</text>
+      <g>
+        <text x="0" y="20">Healthy</text>
+        <rect x="120" y="6" width="220" height="16" rx="8" fill="#1B3461"/>
+        <rect x="120" y="6" width="200" height="16" rx="8" fill="#64FFDA"/>
+        <text x="350" y="20" fill="#8892B0">97%</text>
+      </g>
+      <g transform="translate(0,40)">
+        <text x="0" y="20">Early Blight</text>
+        <rect x="120" y="6" width="220" height="16" rx="8" fill="#1B3461"/>
+        <rect x="120" y="6" width="14" height="16" rx="8" fill="#A78BFA"/>
+        <text x="350" y="20" fill="#8892B0">2%</text>
+      </g>
+      <g transform="translate(0,80)">
+        <text x="0" y="20">Mosaic</text>
+        <rect x="120" y="6" width="220" height="16" rx="8" fill="#1B3461"/>
+        <rect x="120" y="6" width="6" height="16" rx="8" fill="#A78BFA"/>
+        <text x="350" y="20" fill="#8892B0">1%</text>
+      </g>
+    </g>
+  </g>
+  <text x="60" y="60" font-family="ui-monospace, monospace" font-size="14" fill="#64FFDA" letter-spacing="0.18em">CNN � TF-LITE</text>
+</svg>
